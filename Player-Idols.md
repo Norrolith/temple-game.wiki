@@ -5,9 +5,11 @@ Diving is key, as it allows the player to suddenly close an altitude difference.
 
 ##The Obsidian Idol:
 ![The Obsidian Idol](https://raw.githubusercontent.com/Norrolith/temple-game/master/assets/images/obsidian/obsidian_idol1.png)
+
 Slower to manuever, but able to gain altitude quickly, the Obsidian idol is a hammer blow from above.
 ##The Emerald Idol:
 ![The Emerald Idol](https://raw.githubusercontent.com/Norrolith/temple-game/master/assets/images/emerald/emerald_idol1.png)
+
 Nimble and darting the Emerald idol is ideal for those who want to master the parry and riposte of temple.
 
 ## more coming soon
